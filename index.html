@@ -1,1 +1,150 @@
-﻿<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LINEAGE II — L2ROG</title><link rel="stylesheet" href="style.css"></head><body><header class="nav"><div><b>LINEAGE II</b></div><nav class="links"><a href="#">Главная</a><a href="#about">О сервере</a><a href="#steps">Файлы</a><a href="#">Классы</a><a href="#">Форум</a></nav><a href="#steps" class="btn" style="margin:0;padding:8px 18px">Кабинет</a></header><section class="hero"><h1>L2ROG</h1><p style="margin-top:10px;color:#b2ccc2">Lineage II &bull; Interlude x3</p><a href="#steps" class="btn">Начать игру</a></section><main id="about" class="grid"><div class="card"><h2>Статус мира</h2><div class="row"><span>&#9679; Онлайн</span><b>2 418</b></div><a href="#steps" class="btn full">Регистрация</a><a href="#steps" class="btn full">Скачать клиент</a></div><div class="card"><h2>&loz; Новости &loz;</h2><div class="row"><span>Открытие сервера</span><span>16.12</span></div><div class="row"><span>Охота на Антараса</span><span>12.12</span></div></div><div class="card"><h2>На форуме</h2><div class="row"><span>Набор в клан</span></div><div class="row"><span>Рынок Гирана</span></div><div class="row"><span>Поиск группы</span></div></div></main><section id="steps" class="steps"><h2>Первые шаги</h2><div class="sgrid"><div><div class="medallion">&#128220;</div><p>Регистрация</p></div><div><div class="medallion">&#128142;</div><p>Установка</p></div><div><div class="medallion">&#9876;</div><p>Вход</p></div></div><a href="#" class="btn">Начать игру</a></section><footer>&copy; 2026 Lineage II L2ROG</footer></body></html>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>L2ROG — Hybrid Concept | Salvation 140 &bull; High Five</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="logo">L2ROG</div>
+  <nav class="links">
+    <a href="#top">Главная</a>
+    <a href="#features">О сервере</a>
+    <a href="#files">Файлы</a>
+    <a href="#news">Новости</a>
+  </nav>
+  <button class="btn btn-sm" onclick="openReg()">Авторегистрация</button>
+</header>
+
+<section id="top" class="hero">
+  <div class="badge">Hybrid Concept &bull; Salvation (Protocol 140) + High Five</div>
+  <h1>L2ROG</h1>
+  <p class="slogan">Классический мир High Five на современном клиенте Salvation.</p>
+  <p class="subdesc">Движок и клиент Salvation (протокол 140) с классическим геймплеем, стартовыми локациями, квестами и экономикой High Five.</p>
+  <div class="hero-btns">
+    <a href="#files" class="btn btn-accent">Начать игру</a>
+    <a href="#features" class="btn">Особенности сервера</a>
+  </div>
+</section>
+
+<main id="news" class="container">
+  <div class="grid-3">
+    <div class="card">
+      <div>
+        <h2>Статус мира</h2>
+        <div class="row"><span>Статус сервера</span><b id="srv-status"><span class="status-dot" id="srv-dot"></span>Online</b></div>
+        <div class="row"><span>Хроники</span><b>HF5 / Salvation 140</b></div>
+        <div class="row"><span>Онлайн</span><b id="srv-online">142</b></div>
+      </div>
+      <div>
+        <button class="btn full" onclick="openReg()">Авторегистрация</button>
+        <a href="#download-updater" class="btn btn-accent full">Скачать апдейтер (~5 МБ)</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div>
+        <h2>&loz; Новости проекта &loz;</h2>
+        <div class="row"><span>Подготовка к открытию ОБТ L2ROG</span><span>30.12</span></div>
+        <div class="row"><span>Настройка стартовых локаций и квестов HF5</span><span>29.12</span></div>
+        <div class="row"><span>Баланс чемпионов и Community Board Alt+B</span><span>27.12</span></div>
+      </div>
+      <a href="#files" class="btn full">Файлы для входа</a>
+    </div>
+
+    <div class="card">
+      <div>
+        <h2>Сообщество и Форум</h2>
+        <div class="row"><span>Набор в кланы и КП к старту ОБТ</span><span>Открыто</span></div>
+        <div class="row"><span>Предложения по балансу и баг-репорты</span><span>Активно</span></div>
+        <div class="row"><span>База знаний и описание рейтов</span><span>Скоро</span></div>
+      </div>
+      <a href="#features" class="btn full">Изучить концепцию</a>
+    </div>
+  </div>
+</main>
+
+<section id="features" class="container">
+  <h2 class="sec-title">Ключевые особенности сервера</h2>
+  <div class="grid-features">
+    <div class="card">
+      <h3>Классический мир HF5</h3>
+      <p>Восстановлены оригинальные стартовые локации (Говорящий Остров, Эльфийские Руины, Остров Душ), классические монстры, дроп, спойл и стартовые квесты.</p>
+    </div>
+    <div class="card">
+      <h3>Удобный Community Board (Alt+B)</h3>
+      <p>Встроенный Scheme-баффер (профили Воин/Маг, баффы, танцы, песни, резисты, бафф питомцев), быстрые телепорты и статистика персонажа.</p>
+    </div>
+    <div class="card">
+      <h3>Система мобов-чемпионов</h3>
+      <p>В мире встречаются усиленные <span class="champ-blue">Синие</span> (шанс 5%, награда x10) и <span class="champ-red">Красные</span> (шанс 1%, награда x50) чемпионы с уникальной световой подсветкой.</p>
+    </div>
+    <div class="card">
+      <h3>Хардкорная классика</h3>
+      <p>Отключен автолут (предметы и адена поднимаются вручную), настроены эталонные рейты (шанс адены 70%, сбалансированный SP) и подсветка агрессивных монстров.</p>
+    </div>
+    <div class="card">
+      <h3>Информативный Shift+Click</h3>
+      <p>Подробное окно характеристик моба со списками дропа, спойла, скиллов, квестов и расчётом бонусов для чемпионов.</p>
+    </div>
+  </div>
+</section>
+
+<section id="files" class="steps">
+  <h2 class="sec-title">Начать игру на L2ROG</h2>
+  <div class="sgrid">
+    <div class="step-card">
+      <div class="medallion">1</div>
+      <h3>Авторегистрация</h3>
+      <p>Регистрация на сайте не требуется. Просто введите желаемый логин и пароль в клиенте игры при первом входе.</p>
+      <button class="btn" onclick="openReg()">Подробнее о входе</button>
+    </div>
+    <div class="step-card">
+      <div class="medallion">2</div>
+      <h3>Скачать клиент</h3>
+      <p>Полный игровой клиент Lineage II Salvation (Protocol 140), готовый к запуску на нашем сервере.</p>
+      <a href="#download-client" class="btn">Скачать клиент</a><br>
+      <span class="size-tag">Размер: ~18 ГБ</span>
+    </div>
+    <div class="step-card">
+      <div class="medallion">3</div>
+      <h3>Скачать апдейтер</h3>
+      <p>Обязательный апдейтер и патч L2ROG для обновления файлов интерфейса и подключения к серверу.</p>
+      <a href="#download-updater" class="btn btn-accent">Скачать апдейтер</a><br>
+      <span class="size-tag">Размер: ~5 МБ</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  &copy; 2026 L2ROG &bull; Hybrid Concept: Salvation 140 + High Five. Все права на игру принадлежат NCSOFT.
+</footer>
+
+<div id="regModal" class="modal" onclick="if(event.target===this)closeReg()">
+  <div class="modal-box">
+    <h3>Авторегистрация аккаунта</h3>
+    <p>Для игры на <b>L2ROG</b> не нужно создавать аккаунт на сайте.<br><br>Скачайте клиент и апдейтер, запустите игру и просто введите <b>желаемый логин и пароль</b> при первом входе — аккаунт создастся автоматически.</p>
+    <button class="btn btn-accent" onclick="closeReg()">Понятно</button>
+  </div>
+</div>
+
+<script>
+function openReg(){document.getElementById("regModal").classList.add("open")}
+function closeReg(){document.getElementById("regModal").classList.remove("open")}
+async function loadStatus(){
+  try{
+    const r=await fetch("status.json",{cache:"no-store"});
+    if(!r.ok)return;
+    const d=await r.json();
+    const on=d.online===true||d.status==="Online";
+    document.getElementById("srv-status").innerHTML="<span class=\"status-dot"+(on?"":" offline")+"\"></span>"+(on?"Online":"Offline");
+    if(d.players!==undefined)document.getElementById("srv-online").textContent=d.players;
+  }catch(e){}
+}
+loadStatus();
+</script>
+</body>
+</html>
