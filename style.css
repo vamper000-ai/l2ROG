@@ -46,3 +46,9 @@ footer{text-align:center;padding:28px 20px;color:#6c877d;font-size:13px}
 .modal-box h3{font-family:Georgia,serif;font-size:22px;color:#e6f5ef;margin-bottom:12px}
 .modal-box p{font-size:15px;color:#bfd4cc;margin-bottom:20px}
 @media(max-width:860px){.grid-3,.sgrid{grid-template-columns:1fr}.hero h1{font-size:40px}.links{display:none}}
+
+@keyframes glow{0%,100%{box-shadow:0 0 15px #48b98c44}50%{box-shadow:0 0 28px #73ebba88}}
+@keyframes fly{0%{transform:translateY(0);opacity:0}30%{opacity:.9}100%{transform:translateY(-140px) translateX(30px);opacity:0}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#06120e77,#06120eee),url(img/hero-bg.jpg) center/cover,radial-gradient(circle at top,#1b473b,#091713 72%)}
+.particles span{position:absolute;bottom:-10px;width:5px;height:5px;border-radius:50%;background:#9ef5d0;box-shadow:0 0 10px #7be8ba;animation:fly 7s infinite}
